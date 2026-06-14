@@ -5,6 +5,8 @@
   --green-faint: rgba(34,197,94,0.07);
   --blue: #0EA5E9;
   --purple: #8B5CF6;
+  --red: #EF4444;
+  --orange: #F59E0B;
   --bg: #0F172A;
   --surface: #111827;
   --surface2: #1E293B;
@@ -611,6 +613,8 @@ section { position: relative; z-index: 1; }
 .tag-yellow { color: yellow; border-color: rgba(194, 175, 1, 0.3); background: rgba(217, 240, 154, 0.07); }
 .tag-purple { color: var(--purple); border-color: rgba(139,92,246,0.3); background: rgba(139,92,246,0.07);
  }
+.tag-red { color: var(--red); border-color: rgba(239,68,68,0.3); background: rgba(239,68,68,0.07); }
+.tag-orange { color: var(--orange); border-color: rgba(245,158,11,0.3); background: rgba(245,158,11,0.07); }
 
 /* SKILLS */
 .skills-grid {
@@ -848,6 +852,46 @@ section { position: relative; z-index: 1; }
 .project-card:hover .project-thumb {
   background: linear-gradient(135deg, rgba(34,197,94,0.18), rgba(14,165,233,0.12));
 }
+.project-thumb-megatech {
+  background: linear-gradient(135deg, #f4f9fc 0%, #dceef5 55%, #c8e4f0 100%);
+  border-bottom-color: rgba(0, 64, 102, 0.2);
+}
+.project-card:hover .project-thumb-megatech {
+  background: linear-gradient(135deg, #eef6fa 0%, #cce5f0 55%, #b3d9eb 100%);
+}
+.project-thumb-img {
+  max-height: 130px;
+  max-width: 75%;
+  object-fit: contain;
+  position: relative;
+  border-radius: 50%;
+  z-index: 1;
+}
+.tag-megatech {
+  color: #004066;
+  border-color: rgba(0, 64, 102, 0.35);
+  background: rgba(0, 64, 102, 0.1);
+}
+.tag-megatech-light {
+  color: #33A1C4;
+  border-color: rgba(51, 161, 196, 0.35);
+  background: rgba(51, 161, 196, 0.1);
+}
+.project-link-megatech {
+  color: #33A1C4;
+  border-color: rgba(51, 161, 196, 0.35);
+}
+.project-thumb-bluetide {
+  background: linear-gradient(135deg, #050d18 0%, #0a1a2e 55%, #0f2847 100%);
+  border-bottom-color: rgba(56, 189, 248, 0.25);
+}
+.project-card:hover .project-thumb-bluetide {
+  background: linear-gradient(135deg, #081220 0%, #0d2240 55%, #143560 100%);
+}
+.project-link-bluetide {
+  color: #38bdf8;
+  border-color: rgba(56, 189, 248, 0.35);
+}
 .project-body { padding: 24px; }
 .project-name { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
 .project-desc {
@@ -880,6 +924,14 @@ section { position: relative; z-index: 1; }
   transition: all 0.2s;
 }
 .project-link:hover { border-color: var(--border-hover); color: var(--green); }
+.project-link.project-link-megatech:hover {
+  color: #5ec4e8;
+  border-color: rgba(51, 161, 196, 0.55);
+}
+.project-link.project-link-bluetide:hover {
+  color: #7dd3fc;
+  border-color: rgba(56, 189, 248, 0.55);
+}
 
 /* EDUCATION */
 .edu-grid {
